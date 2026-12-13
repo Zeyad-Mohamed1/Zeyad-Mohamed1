@@ -34,7 +34,7 @@ Also experienced with Django, Laravel, PostgreSQL, MongoDB, Redis, Docker, and P
 | **Wasal Pay** | Web frontend and backend for merchant payment confirmation | [Live](https://wasal-pay.com/en) |
 | **TaraCar** | Web frontend and backend for a marketplace serving car buyers, sellers, and showrooms | [Live](https://taracar.store/en) |
 | **HR System** | Multi-company attendance, payroll, and employee requests; web and backend delivery | [Live](https://hrsystem.cloud/en) |
-| **My Menue** | Web frontend and backend for a QR-based restaurant menu product | — |
+| **My Menue** | Web frontend and backend for a QR-based restaurant menu product | [Live](https://my-menue.com/) |
 | **Paybotx** | Marketing site for an enterprise card and crypto payments platform (Visa, Mastercard, Apple Pay, Google Pay, crypto), POS/hardware showcase, lead capture | [Live](https://paybotx.com) |
 | **TapSnap** | NFC/QR digital business cards and wallets — Apple Wallet passes, Stripe, agent commissions, analytics | [Live](https://tapsnap.ai) |
 | **Xoinpay** | Crypto payment gateway for merchants (300+ cryptocurrencies) — QR POS, Web3 checkout, white-label portal | [Live](https://www.xoinpay.com/) |
