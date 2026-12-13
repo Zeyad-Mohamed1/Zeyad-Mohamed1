@@ -18,7 +18,6 @@
 | TapSnap | NFC and QR digital business cards with Apple Wallet passes and reseller tools. | [Product site](https://tapsnap.ai/) |
 | GiftCards Xchange | Gift-card exchange with Stripe Connect payouts and live notifications. | [Product site](https://giftcardsxchange.com/) |
 | GCX Shop | Gift-card storefront with checkout, order tracking, and real-time chat. | [Product site](https://gcxshop.com/) |
-| Roommate | Saudi rental and roommate marketplace with location search and booking deposits. | [Product site](https://roommatesaudi.com/en) |
 
 ## Experience
 
@@ -32,3 +31,4 @@
 - **Backend:** NestJS, Node.js, Express, Django, Laravel, REST APIs, GraphQL, WebSockets
 - **Data and queues:** PostgreSQL, MongoDB, MySQL, Redis, Prisma, BullMQ
 - **Integrations and tools:** Stripe, Paymob, WhatsApp Business API, Docker, Git, CI/CD
+
