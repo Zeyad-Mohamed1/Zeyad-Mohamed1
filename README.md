@@ -31,6 +31,7 @@ Also experienced with Django, Laravel, PostgreSQL, MongoDB, Redis, Docker, and P
 | Project | Description | Links |
 |---------|-------------|--------|
 | **Khayrat** | Web and backend work for multi-brand ordering and loyalty, including Nora Burger, 911 Pizza, Taybat Almadina, and Burgeration | [App hub](https://khayratco.sa/en/) |
+| **Msgera** | WhatsApp Business platform for campaigns, contacts, and automation | [Live](https://msgera.io/) |
 | **Wasal Pay** | Web frontend and backend for merchant payment confirmation | [Live](https://wasal-pay.com/en) |
 | **TaraCar** | Web frontend and backend for a marketplace serving car buyers, sellers, and showrooms | [Live](https://taracar.store/en) |
 | **HR System** | Multi-company attendance, payroll, and employee requests; web and backend delivery | [Live](https://hrsystem.cloud/en) |
