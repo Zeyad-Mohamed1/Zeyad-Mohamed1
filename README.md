@@ -1,6 +1,6 @@
 # Zeyad Mohamed Elsharawy
 
-**Full-Stack Developer** based in Alexandria, Egypt. I have 3+ years of experience, including freelance client work, building web interfaces, dashboards, APIs, and integrations with TypeScript, React, Next.js, and NestJS.
+**Full-Stack Developer** based in Alexandria, Egypt. I have 5+ years of experience building web interfaces, dashboards, APIs, and integrations with TypeScript, React, Next.js, and NestJS.
 
 [LinkedIn](https://www.linkedin.com/in/zeyad-sharawy-1401b8256/) · [Email](mailto:zeyadelsharawy709@gmail.com)
 
@@ -23,7 +23,7 @@
 
 - **AMRK Company (Khayrat)** · Jan 2026 – Nov 2026 · Built web interfaces, dashboards, and backend services for restaurant ordering and loyalty.
 - **TacTech AI** · Jan 2025 – Jan 2026 · Built features and REST integrations for AI-powered web applications.
-- **Freelance** · Dec 2022 – Jan 2025 · Delivered client web applications and integrations across e-commerce, logistics, education, fintech, and real estate.
+- **Tuf Coding** · Apr 2021 – Jan 2025 · Delivered client web applications and integrations across e-commerce, logistics, education, fintech, and real estate.
 
 ## Tech stack
 
