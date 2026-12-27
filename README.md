@@ -2,7 +2,7 @@
 
 **Full-Stack Developer** based in Alexandria, Egypt. I have 5+ years of experience building web interfaces, dashboards, APIs, and integrations with TypeScript, React, Next.js, and NestJS.
 
-[LinkedIn](https://www.linkedin.com/in/zeyad-sharawy-1401b8256/) · [Email](mailto:zeyadelsharawy709@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/zeyad-sharawy) · [Email](mailto:zeyadelsharawy709@gmail.com)
 
 ## Selected projects with public sites
 
