@@ -21,9 +21,9 @@
 
 ## Experience
 
-- **AMRK Company (Khayrat)** · Jan 2026 – Dec 2026 · Built web interfaces, dashboards, and backend services for restaurant ordering and loyalty.
-- **TacTech AI** · Jan 2025 – Jan 2026 · Built features and REST integrations for AI-powered web applications.
-- **Tuf Coding** · Apr 2021 – Jan 2025 · Remote full-time. Built production web applications using NestJS, Next.js, and Django, including GCX Shop.
+- **AMRK Company (Khayrat)** · Jan 2026 – Dec 2026 · Built ordering and loyalty systems for 9 restaurant brands (Nora Burger, 911, Azmiah, Burgeration, Cookie, Mama Bagels, Rawk, Taybat El Madina, Trieste) with NestJS and Prisma on AWS ECS Fargate, a shared Admin Dashboard (AWS App Runner backend and AWS Amplify frontend), and a shared PostgreSQL/RDS loyalty and wallet platform including Al Rajhi Mokafaa integration.
+- **TacTech AI** · Jan 2025 – Jan 2026 · Worked on client applications including the Smouha SC app (Smouha Sporting Club) and IGR (ERP for Ghoneim Developments Group).
+- **Tuf Coding** · Apr 2021 – Jan 2025 · Specialized in e-commerce platforms and storefronts, including GCX Shop and GiftCards Xchange, and client web apps using NestJS, Next.js, and Django.
 
 ## Tech stack
 
